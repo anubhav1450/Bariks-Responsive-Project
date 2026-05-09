@@ -1,8 +1,8 @@
 # Barkis Responsive
 
-A responsive frontend project originally built in June 2025 while learning responsive web design and frontend development concepts during my internship preparation journey.
+I originally built this project in June 2025 as a revision of responsive web design and frontend fundamentals during my internship preparation phase.
 
-After almost a year, I decided to properly organize and publish this project on GitHub because it represents an important part of my learning phase where I started understanding how real-world responsive layouts are built and adjusted for different screen sizes.
+After revisiting some of my older frontend projects, I decided to properly organize and upload this one to GitHub because it reflects an important part of my learning journey in frontend development.
 
 ## Preview
 
@@ -40,6 +40,6 @@ While building this project I practiced:
 
 ## Purpose
 
-This project was created for practice and learning during internship preparation to improve frontend and responsive design skills.
+This project was created for practice and revision during internship preparation to strengthen frontend and responsive design fundamentals.
 
 Other developers and learners can also use this project for practice, UI inspiration, and improving their CSS and responsive design skills by trying to recreate the layouts on their own.
